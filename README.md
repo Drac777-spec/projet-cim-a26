@@ -29,6 +29,10 @@ Le système comprend :
 
 -Le microcontrôleur compare le poids mesuré aux seuils prédéfinis 
  afin de déterminer la catégorie de l'objet.
+ L'objet peut être de trois categories:
+ - Leger
+ - Lourd
+ - Erreur
 ## 4-Tri automatique 
 ![Texte alternatif](images/image-tri.png)
 ![Texte alternatif](images/image-tri2.png)
