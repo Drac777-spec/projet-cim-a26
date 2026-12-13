@@ -1,10 +1,7 @@
 # Projet-cim-a26
 Projet: Convoyeur Modulaire Industriel automne 2026
 
-![Texte alternatif](images/convoyeur1.png)
-![Texte alternatif](images/convoyeur2.png)
-![Texte alternatif](images/convoyeur3.png)
-
+![Texte alternatif](images/image-final-convoyeur.png)
 # Objectif du projet
 Ce projet est un système qui permet de trier des objets en fonction de leur poids avec l'aide de convoyeur.
 
