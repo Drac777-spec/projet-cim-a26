@@ -17,16 +17,35 @@ Le système comprend :
 - Un mécanisme de tri automatisé
 # Fonctionnement
 ## 1-Dépôt du poids sur la balance
+![Texte alternatif](images/image-depot.png)
+
 -L'utilisateur depose un poids sur la balance 
 ## 2-Mesure du poids
+![Texte alternatif](images/image-mesure.png)
+
 -La balance mesure la masse de l'objet et transmet les données au microcontrôleur.
 ## 3-Classification de l'objet
+![Texte alternatif](images/image-classification.png)
+
 -Le microcontrôleur compare le poids mesuré aux seuils prédéfinis 
  afin de déterminer la catégorie de l'objet.
 ## 4-Tri automatique 
+![Texte alternatif](images/image-tri.png)
+![Texte alternatif](images/image-tri2.png)
+
 -Le mécanisme de tri dirige l'objet vers le bac correspondant à sa catégorie.
 ## 5-Préparation du prochain cycle
+![Texte alternatif](images/image-initial.png)
+
 -Le système revient à son état initial et attend l'arrivée du prochain objet.
+# Auteurs 
+-Khadim Dioume 
+
+-Willam Cyr
+
+-Djamil-Issane
+
+-Emmanuel Djè
 # Structure générale du dépôt
 
 ```text
@@ -148,8 +167,8 @@ Contient les gabarits qui seront complétés lors du **Sprint 3**.
 ##  Démarrage rapide
 
 ### 1. Prérequis
-- Carte Nucleo‑L432KC  
-- STM32CubeIDE installé  
+- Carte Arduino Nano
+- Arduino installé  
 - Câble USB pour programmer la carte  
 - (Optionnel) Bibliothèque SSD1306 pour l’écran OLED  
 - (Optionnel) Librairie pour le capteur de poids / HX711
