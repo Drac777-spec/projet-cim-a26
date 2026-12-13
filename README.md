@@ -2,9 +2,31 @@
 Projet: Convoyeur Modulaire Industriel automne 2026
 
 ![Texte alternatif](images/image-final-convoyeur.png)
-# Objectif du projet
-Ce projet est un système qui permet de trier des objets en fonction de leur poids avec l'aide de convoyeur.
+# Description du projet
+Projet réalisé dans le cadre du cours Planification de projets(automne 2026)
 
+Le système permet de transporter des objets sur un convoyeur, de mesurer leur poids à l'aide d'une balance, puis de les trier automatiquement dans un bac correspondant à leur catégorie.
+
+Le système comprend :
+
+- Un convoyeur motorisé
+- Un capteur infrarouge de détection
+- Une balance électronique
+- Un Arduino pour le traitement des données
+- Un écran pour l'affichage
+- Un mécanisme de tri automatisé
+# Fonctionnement
+## 1-Dépôt du poids sur la balance
+-L'utilisateur depose un poids sur la balance 
+## 2-Mesure du poids
+-La balance mesure la masse de l'objet et transmet les données au microcontrôleur.
+## 3-Classification de l'objet
+-Le microcontrôleur compare le poids mesuré aux seuils prédéfinis 
+ afin de déterminer la catégorie de l'objet.
+## 4-Tri automatique 
+-Le mécanisme de tri dirige l'objet vers le bac correspondant à sa catégorie.
+## 5-Préparation du prochain cycle
+-Le système revient à son état initial et attend l'arrivée du prochain objet.
 # Structure générale du dépôt
 
 ```text
