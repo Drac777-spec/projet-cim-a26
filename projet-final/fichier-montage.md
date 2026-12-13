@@ -1,6 +1,6 @@
 # Montage du projet final
 
-![Système final assemblé](../../images/image-final-convoyeur.png)
+![Texte alternatif](images/image-final-convoyeur.png)
 
 Ce guide décrit, étape par étape, l'assemblage mécanique et électronique du système final : trois convoyeurs, trois bacs, une balance, trois servomoteurs et un PCB, montés sur une maquette fixe.
 
@@ -62,7 +62,7 @@ La liste complète du matériel se trouve dans la [nomenclature (BOM)](bom-proje
 
 ### Étape 3.1 : Assemblage du châssis et du moteur (étapes 1 à 5)
 
-![Assemblage étapes 1 à 5](../../images/etape1-2-3-4-5-montage-convoyeur.png)
+![Texte alternatif](images/etape1-2-3-4-5-montage-convoyeur.png)
 
 1. Fixer le **moteur à engrenages** sur le flanc du châssis avec des vis **M3,5 × 12 mm**.
 2. Fixer la traverse de liaison entre les deux flancs avec des vis **M3 × 16 mm**.
@@ -76,7 +76,7 @@ La liste complète du matériel se trouve dans la [nomenclature (BOM)](bom-proje
 
 ### Étape 3.2 : Fermeture du châssis et pose de la courroie (étapes 6 à 8)
 
-![Assemblage étapes 6 à 8](../../images/etape6-7-8-montage-convoyeur.png)
+![Texte alternatif](images/etape6-7-8-montage-convoyeur.png)
 
 6. Poser le **second flanc** du châssis et le visser avec des vis **M3 × 16 mm**.
 7. Enrouler la **courroie à maillons** autour des deux rouleaux, puis la refermer.
@@ -91,7 +91,7 @@ La longueur de la courroie dépend de la configuration de la ligne :
 
 ### Étape 3.3 : Support du capteur (étapes 9 à 12)
 
-![Assemblage étapes 9 à 12](../../images/etape9-10-11-12-montage-convoyeur.png)
+![Texte alternatif](images/etape9-10-11-12-montage-convoyeur.png)
 
 9. Fixer le capteur dans son boîtier avec une vis **M3 × 6 mm**.
 10. Fermer le boîtier avec son couvercle.
@@ -102,7 +102,7 @@ La longueur de la courroie dépend de la configuration de la ligne :
 
 ### Étape 3.4 : Servomoteur et accessoires (étapes 13 à 16)
 
-![Assemblage étapes 13 à 16](../../images/etape13-14-15-16-montage-convoyeur.png)
+![Texte alternatif](images/etape13-14-15-16-montage-convoyeur.png)
 
 13. Fixer le **micro-servomoteur** dans son support avec des vis **M2 × 8 mm**, puis visser le bras de tri sur l'axe du servo avec la vis fournie.
 14. Monter le support du servomoteur sur le côté du convoyeur.
@@ -111,7 +111,7 @@ La longueur de la courroie dépend de la configuration de la ligne :
 
 ### Étape 3.5 : Accessoires optionnels (étapes 17 et 18)
 
-![Assemblage étapes 17 et 18](../../images/etape17-18-montage-convoyeur.png)
+![Texte alternatif](images/etape17-18-montage-convoyeur.png)
 
 17. Installer au besoin les **accessoires de guidage** : barrière réglable, butées, rallonge et rampe de chargement (vis **M4 × 12 mm**).
 18. Fixer le **guide-câbles** sous le convoyeur pour organiser le câblage des moteurs et des capteurs.
